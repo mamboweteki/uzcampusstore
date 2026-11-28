@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { TAGLINE, SUPPORT_EMAIL } from "@/lib/constants";
-import { Mail, Globe } from "lucide-react";
 
 const SHOP_CATEGORIES = [
   { label: "All Categories", href: "#categories" },
@@ -38,19 +37,19 @@ const LEGAL_LINKS = [
   { label: "Safety & Security", href: "#safety" },
 ];
 
-const SOCIAL_LINKS: { label: string; href: string; icon: string }[] = [
-  { label: "Facebook", href: "#", icon: "facebook" },
-  { label: "Instagram", href: "#", icon: "instagram" },
-  { label: "X (Twitter)", href: "#", icon: "x" },
-  { label: "WhatsApp", href: "#", icon: "whatsapp" },
-  { label: "LinkedIn", href: "#", icon: "linkedin" },
-  { label: "TikTok", href: "#", icon: "tiktok" },
+const SOCIAL_LINKS: { label: string; href: string }[] = [
+  { label: "Facebook", href: "#" },
+  { label: "Instagram", href: "#" },
+  { label: "X (Twitter)", href: "#" },
+  { label: "WhatsApp", href: "#" },
+  { label: "LinkedIn", href: "#" },
+  { label: "TikTok", href: "#" },
 ];
 
 export default function Footer() {
   return (
     <footer className="bg-navy-950">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+      <div className="container-width py-16 lg:py-20">
         {/* Top: Logo + tagline */}
         <div className="flex flex-col items-center justify-between gap-10 md:flex-row md:items-start mb-14">
           <div className="flex items-center gap-2.5 justify-center md:justify-start max-w-md">

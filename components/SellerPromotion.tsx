@@ -7,7 +7,7 @@ export default function SellerPromotion() {
   return (
     <section
       id="seller-promotion"
-      className="relative overflow-hidden bg-[#F5F7FB] py-24 sm:py-28"
+      className="relative overflow-hidden bg-[#F5F7FB] py-24 sm:py-28 border-b border-slate-200"
     >
       {/* Background image */}
       <div

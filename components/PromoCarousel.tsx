@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
@@ -70,8 +69,8 @@ const PROMO_CARDS: PromoCard[] = [
 
 export default function PromoCarousel() {
   return (
-    <section id="promo-carousel" className="bg-white py-16 sm:py-20">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    <section id="promo-carousel" className="bg-white py-16 sm:py-20 border-b border-slate-200">
+      <div className="container-width">
         <div className="flex items-center justify-between gap-4 mb-12 sm:mb-16">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-royal-600">
@@ -89,7 +88,7 @@ export default function PromoCarousel() {
             data-carousel="promo"
           >
             {PROMO_CARDS.map((card) => (
-              <Link
+              <a
                 key={card.id}
                 href={card.href}
                 className="flex-shrink-0 w-[340px] sm:w-[380px] md:w-[420px] lg:w-[480px] rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm transition-all duration-300 group hover:border-royal-200 hover:shadow-xl hover:shadow-royal-600/10"
@@ -126,7 +125,7 @@ export default function PromoCarousel() {
                     <ArrowRight className="h-4 w-4 text-royal-600" aria-hidden="true" />
                   </div>
                 </div>
-              </Link>
+              </a>
             ))}
           </div>
 

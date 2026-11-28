@@ -17,13 +17,13 @@ function ProductCard({ product }: { product: ProductCardProps }) {
   };
 
   return (
-    <div className="flex-shrink-0 w-[210px] sm:w-[230px] rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-royal-200 hover:shadow-lg">
+    <div className="flex-shrink-0 w-[210px] sm:w-[230px] md:w-[250px] rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-royal-200 hover:shadow-lg">
       <div className="relative aspect-square overflow-hidden bg-slate-100">
         <Image
           src={product.image}
           alt={product.alt}
           fill
-          sizes="210px"
+          sizes="(max-width: 768px) 100vw, 250px"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
           priority={product.id === DEMO_PRODUCTS[0].id}
         />
@@ -101,7 +101,7 @@ function ProductCard({ product }: { product: ProductCardProps }) {
           </button>
           <button
             type="button"
-            className="h-9 w-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-600 transition-all hover:bg-soft hover:text-[#123F83] hover:border-royal-500"
+            className="h-9 w-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-600 transition-all hover:bg-[#F5F7FB] hover:text-[#123F83] hover:border-royal-500"
             aria-label="View product"
           >
             <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -126,8 +126,8 @@ export default function ProductSection({
   sectionId,
 }: ProductSectionProps) {
   return (
-    <section id={sectionId} className="bg-white py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    <section id={sectionId} className="bg-white py-16 sm:py-20 border-b border-slate-200">
+      <div className="container-width">
         <div className="flex items-center justify-between gap-4 mb-12 sm:mb-16">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-royal-600">

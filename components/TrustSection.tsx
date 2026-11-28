@@ -37,8 +37,8 @@ const BENEFITS: Benefit[] = [
 
 export default function TrustSection() {
   return (
-    <section id="trust" className="bg-white py-20 sm:py-24 border-t border-slate-200">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    <section id="trust" className="bg-white py-20 sm:py-24 border-b border-slate-200">
+      <div className="container-width">
         <div className="grid gap-12 sm:gap-16 lg:grid-cols-4 items-start">
           {BENEFITS.map((benefit) => (
             <div key={benefit.title} className="flex flex-col gap-4">

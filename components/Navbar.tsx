@@ -2,17 +2,9 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import {
-  Menu,
-  X,
-  ShoppingCart,
-  Heart,
-  User,
-  Search,
-  MapPin,
-  ChevronDown,
-} from "lucide-react";
+import { Menu, X, ShoppingCart, Heart, User, Search, MapPin } from "lucide-react";
 import { MARKETPLACE_NAME, TAGLINE } from "@/lib/constants";
+import { Button } from "@/components/ui/button";
 
 const SECONDARY_NAV = [
   { label: "All Categories", href: "#categories" },
@@ -54,7 +46,7 @@ export default function Navbar() {
     >
       {/* Top bar */}
       <div className="bg-[#F5F7FB] border-b border-slate-200">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="container-width">
           <div className="flex items-center justify-between gap-4 py-2.5 text-xs font-medium">
             <div className="flex items-center gap-2 text-slate-600">
               <MapPin className="h-4 w-4 text-royal-600" aria-hidden="true" />
@@ -71,7 +63,7 @@ export default function Navbar() {
 
       {/* Main nav */}
       <div className="bg-white">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="container-width">
           <div className="flex items-center justify-between gap-4 py-4">
             {/* Logo */}
             <Link
@@ -105,7 +97,7 @@ export default function Navbar() {
             <div className="flex items-center gap-3">
               <Link
                 href="/signin"
-                className="hidden sm:flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition-all hover:bg-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
+                className="hidden sm:flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition-all hover:bg-[#F5F7FB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
                 aria-label="Account"
               >
                 <User className="h-4 w-4" aria-hidden="true" />
@@ -113,14 +105,14 @@ export default function Navbar() {
               </Link>
               <button
                 type="button"
-                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
+                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-[#F5F7FB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
                 aria-label="Wishlist"
               >
                 <Heart className="h-4 w-4 text-slate-600" aria-hidden="true" />
               </button>
               <button
                 type="button"
-                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
+                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-[#F5F7FB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
                 aria-label={`Shopping cart (${cartCount} items)`}
               >
                 <div className="relative">
@@ -132,13 +124,12 @@ export default function Navbar() {
                   )}
                 </div>
               </button>
-              <button
-                type="button"
-                className="bg-[#123F83] text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-[#123F83]/30 transition-all hover:bg-[#0d2f63] hover:shadow-xl active:scale-[0.98] lg:hidden"
-                aria-label="Sell on UZ Store"
+              <Link
+                href="#seller-promotion"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#123F83] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-[#123F83]/30 transition-all duration-300 hover:bg-[#0d2f63] hover:shadow-xl hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98]"
               >
                 Sell
-              </button>
+              </Link>
               <button
                 type="button"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-navy-900 transition-colors hover:bg-slate-100 sm:hidden"
@@ -158,7 +149,7 @@ export default function Navbar() {
       <div className={`bg-white border-b border-slate-200 transition-all duration-300 ${
         scrolled ? "-translate-y-full opacity-0" : ""
       }`}>
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="container-width">
           <div className="overflow-x-auto pb-3 no-scrollbar">
             <div className="flex gap-6 min-w-max">
               {SECONDARY_NAV.map((item) => (
@@ -202,7 +193,7 @@ export default function Navbar() {
                 <Link
                   href={item.href}
                   onClick={() => setIsOpen(false)}
-                  className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-slate-50 hover:text-[#123F83]"
+                  className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-[#F5F7FB] hover:text-[#123F83]"
                 >
                   {item.label}
                 </Link>
@@ -212,19 +203,20 @@ export default function Navbar() {
           <div className="mt-6 space-y-3">
             <Link
               href="/signin"
-              className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-slate-50 hover:text-[#123F83]"
+              className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-[#F5F7FB] hover:text-[#123F83]"
             >
               <div className="flex items-center justify-between">
                 <span>Account / Sign in</span>
-                <ChevronDown className="h-4 w-4 text-slate-400" />
+                <span className="text-slate-400">→</span>
               </div>
             </Link>
-            <button
-              type="button"
-              className="w-full rounded-full bg-[#123F83] px-6 py-3.5 text-base font-bold text-white shadow-xl shadow-[#123F83]/30 transition-all hover:bg-[#0d2f63] hover:shadow-2xl active:scale-[0.98]"
+            <Button
+              variant="primary"
+              size="lg"
+              className="w-full"
             >
               Sell on UZ Store
-            </button>
+            </Button>
           </div>
           <p className="mt-6 text-center text-xs text-slate-500">{TAGLINE}</p>
         </div>

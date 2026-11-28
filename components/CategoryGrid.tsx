@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight } from "lucide-react";
 import { PRODUCT_CATEGORIES } from "@/lib/constants";
@@ -75,8 +74,8 @@ const CATEGORIES: CategoryItem[] = PRODUCT_CATEGORIES.map((cat) => ({
 
 export default function CategoryGrid() {
   return (
-    <section id="categories" className="bg-[#F5F7FB] py-20 sm:py-24">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+    <section id="categories" className="bg-[#F5F7FB] py-16 sm:py-20 border-b border-slate-200">
+      <div className="container-width">
         <div className="mx-auto max-w-2xl text-center mb-16 sm:mb-20">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-royal-600">
             Shop by Category
@@ -105,7 +104,7 @@ function CategoryCard({ category }: { category: CategoryItem }) {
     <div className="group rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm transition-all duration-300 hover:border-royal-200 hover:shadow-lg hover:shadow-royal-600/10">
       <div className="grid grid-cols-2 gap-3">
         {category.subcategories.map((sub) => (
-          <Link
+          <a
             key={sub.id}
             href="#featured"
             className="relative aspect-square overflow-hidden rounded-xl bg-slate-100"
@@ -121,7 +120,7 @@ function CategoryCard({ category }: { category: CategoryItem }) {
             <span className="absolute bottom-2 left-2 z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white/90 backdrop-blur text-[10px] font-bold uppercase tracking-wide text-navy-900 shadow-sm border border-white/60">
               {sub.name}
             </span>
-          </Link>
+          </a>
         ))}
       </div>
 
@@ -130,12 +129,12 @@ function CategoryCard({ category }: { category: CategoryItem }) {
           {category.name}
         </h3>
         <div className="mt-3 flex items-center gap-2 text-sm">
-          <Link
+          <a
             href="#featured"
             className="font-semibold text-royal-600 hover:text-royal-700 transition-colors"
           >
             View More
-          </Link>
+          </a>
           <ChevronRight className="h-3.5 w-3.5 text-royal-600" aria-hidden="true" />
         </div>
       </div>
