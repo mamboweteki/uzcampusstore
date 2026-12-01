@@ -121,7 +121,7 @@ function AddToCartButton({ added, onAdd }: { added: boolean; onAdd: () => void }
     <button
       type="button"
       onClick={onAdd}
-      className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FFA41C] py-3 text-sm font-bold text-white shadow-lg shadow-[#FFA41C]/30 transition-all duration-300 hover:bg-[#fa8f0e] hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98]"
+      className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-amber-500 py-3 text-sm font-bold text-white shadow-lg shadow-amber-500/40 transition-all duration-300 hover:bg-amber-600 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700 active:scale-[0.98]"
     >
       {added ? (
         <>
@@ -157,7 +157,7 @@ function LargeProductCard({ product }: { product: FeaturedProduct }) {
           className="object-cover transition-transform duration-700 group-hover:scale-105"
         />
         {product.badge ? (
-          <span className="absolute left-4 top-4 rounded-full bg-[#B12704] px-4 py-2 text-xs font-bold uppercase tracking-wide text-white shadow-lg">
+          <span className="absolute left-4 top-4 rounded-full bg-red-600 px-4 py-2 text-xs font-bold uppercase tracking-wide text-white shadow-lg">
             {product.badge}
           </span>
         ) : null}
@@ -178,7 +178,7 @@ function LargeProductCard({ product }: { product: FeaturedProduct }) {
         </div>
 
         <div className="mt-4 flex items-baseline gap-2">
-          <span className="font-display text-4xl font-extrabold text-[#B12704]">${product.price.toFixed(2)}</span>
+          <span className="font-display text-4xl font-extrabold text-red-600">${product.price.toFixed(2)}</span>
           {product.listPrice ? (
             <span className="text-sm text-slate-400 line-through">${product.listPrice.toFixed(2)}</span>
           ) : null}
@@ -254,7 +254,7 @@ function SmallProductCard({ product }: { product: FeaturedProduct }) {
         </div>
 
         <div className="mt-0.5 flex items-baseline gap-2">
-          <span className="font-display text-xl font-extrabold text-[#B12704]">${product.price.toFixed(2)}</span>
+          <span className="font-display text-xl font-extrabold text-red-600">${product.price.toFixed(2)}</span>
           {product.listPrice ? (
             <span className="text-xs text-slate-400 line-through">${product.listPrice.toFixed(2)}</span>
           ) : null}

@@ -22,7 +22,7 @@ export default function Hero() {
       key={variant}
       id="home"
       className={`relative overflow-hidden ${
-        variant === "banner" ? "bg-navy-900" : "bg-[#F5F7FB]"
+        variant === "banner" ? "bg-navy-900" : "bg-royal-50"
       } pb-16 pt-32 sm:pt-40 lg:pb-16 lg:pt-36`}
     >
       {variant === "primary" ? (
@@ -39,7 +39,7 @@ export default function Hero() {
               sizes="100vw"
               className="object-cover opacity-85 transition-opacity duration-2000 ease-in-out"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#F5F7FB] via-[#F5F7FB]/85 to-[#F5F7FB]/55" />
+            <div className="absolute inset-0 bg-gradient-to-r from-royal-50 via-royal-50/85 to-royal-50/55" />
             <div className="absolute -top-16 -left-16 h-96 w-96 rounded-full bg-royal-400/20 blur-3xl animate-float-y" />
             <div
               className="absolute -bottom-32 -right-16 h-[28rem] w-[28rem] rounded-full bg-sun-300/20 blur-3xl animate-float-y"
@@ -84,12 +84,12 @@ export default function Hero() {
                 >
                   <a
                     href="/marketplace/explore"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#123F83] px-9 py-4 text-lg font-bold text-white shadow-xl shadow-[#123F83]/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0d2f63] hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98] sm:w-auto"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-royal-600 px-9 py-4 text-lg font-bold text-white shadow-xl shadow-royal-600/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-royal-700 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700 active:scale-[0.98] sm:w-auto"
                   >
                     <ArrowRight className="h-5 w-5" aria-hidden="true" />
                     Explore Marketplace
                   </a>
-                  <RegisterButton className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-[#123F83] bg-white px-9 py-4 text-lg font-bold text-[#123F83] shadow-lg shadow-[#123F83]/10 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#123F83]/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98] sm:w-auto">
+                  <RegisterButton className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-royal-600 bg-white px-9 py-4 text-lg font-bold text-royal-600 shadow-lg shadow-royal-600/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-royal-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700 active:scale-[0.98] sm:w-auto">
                     Start Selling
                   </RegisterButton>
                 </div>
@@ -142,7 +142,7 @@ export default function Hero() {
                   </p>
                 </div>
                 <div className="w-full md:w-auto">
-                  <RegisterButton className="w-full rounded-full bg-[#123F83] px-8 py-4 text-base font-bold text-white shadow-xl shadow-[#123F83]/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0d2f63] hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98] sm:w-auto">
+                  <RegisterButton className="w-full rounded-full bg-royal-600 px-8 py-4 text-base font-bold text-white shadow-xl shadow-royal-600/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-royal-700 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700 active:scale-[0.98] sm:w-auto">
                     Register Now
                   </RegisterButton>
                 </div>
@@ -215,7 +215,7 @@ export default function Hero() {
             >
               <a
                 href="/marketplace/explore"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#123F83] px-9 py-4 text-lg font-bold text-white shadow-xl shadow-royal-900/40 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0d2f63] hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98] sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-royal-600 px-9 py-4 text-lg font-bold text-white shadow-xl shadow-royal-900/40 transition-all duration-300 hover:-translate-y-0.5 hover:bg-royal-700 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700 active:scale-[0.98] sm:w-auto"
               >
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
                 Explore Marketplace

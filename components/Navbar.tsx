@@ -45,7 +45,7 @@ export default function Navbar() {
       }`}
     >
       {/* Top bar */}
-      <div className="bg-[#F5F7FB] border-b border-slate-200">
+      <div className="bg-royal-50 border-b border-royal-100">
         <div className="container-width">
           <div className="flex items-center justify-between gap-4 py-2.5 text-xs font-medium">
             <div className="flex items-center gap-2 text-slate-600">
@@ -54,8 +54,8 @@ export default function Navbar() {
             </div>
             <div className="hidden sm:flex items-center gap-4 text-slate-500">
               <span>Free delivery on orders over $25</span>
-              <span className="border-r border-slate-300 pr-4" />
-              <span>Student discounts available</span>
+              <span className="border-r border-royal-200 pr-4" />
+              <span className="text-royal-700">Student discounts available</span>
             </div>
           </div>
         </div>
@@ -97,7 +97,7 @@ export default function Navbar() {
             <div className="flex items-center gap-3">
               <Link
                 href="/signin"
-                className="hidden sm:flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition-all hover:bg-[#F5F7FB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
+                className="hidden sm:flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition-all hover:bg-royal-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700"
                 aria-label="Account"
               >
                 <User className="h-4 w-4" aria-hidden="true" />
@@ -105,20 +105,20 @@ export default function Navbar() {
               </Link>
               <button
                 type="button"
-                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-[#F5F7FB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
+                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-royal-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700"
                 aria-label="Wishlist"
               >
                 <Heart className="h-4 w-4 text-slate-600" aria-hidden="true" />
               </button>
               <button
                 type="button"
-                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-[#F5F7FB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83]"
+                className="relative hidden sm:flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-2.5 transition-all hover:bg-royal-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700"
                 aria-label={`Shopping cart (${cartCount} items)`}
               >
                 <div className="relative">
                   <ShoppingCart className="h-4 w-4 text-slate-600" aria-hidden="true" />
                   {cartCount > 0 && (
-                    <span className="absolute -top-1 -right-1 h-4 w-4 rounded-full bg-[#B12704] text-[10px] font-bold text-white flex items-center justify-center">
+                    <span className="absolute -top-1 -right-1 h-4 w-4 rounded-full bg-royal-600 text-[10px] font-bold text-white flex items-center justify-center">
                       {cartCount}
                     </span>
                   )}
@@ -126,7 +126,7 @@ export default function Navbar() {
               </button>
               <Link
                 href="#seller-promotion"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#123F83] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-[#123F83]/30 transition-all duration-300 hover:bg-[#0d2f63] hover:shadow-xl hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#123F83] active:scale-[0.98]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-royal-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-royal-600/30 transition-all duration-300 hover:bg-royal-700 hover:shadow-xl hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal-700 active:scale-[0.98]"
               >
                 Sell
               </Link>
@@ -156,7 +156,7 @@ export default function Navbar() {
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="whitespace-nowrap text-sm font-medium text-slate-600 transition-colors hover:text-[#123F83] hover:border-royal-500 border-b-2 border-transparent pb-2"
+                  className="whitespace-nowrap text-sm font-medium text-slate-600 transition-colors hover:text-royal-700 hover:border-royal-500 border-b-2 border-transparent pb-2"
                 >
                   {item.label}
                 </Link>
@@ -181,7 +181,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setIsOpen(false)}
-              className="text-slate-600 hover:text-[#123F83]"
+              className="text-slate-600 hover:text-royal-700"
               aria-label="Close menu"
             >
               <X className="h-5 w-5" />
@@ -193,7 +193,7 @@ export default function Navbar() {
                 <Link
                   href={item.href}
                   onClick={() => setIsOpen(false)}
-                  className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-[#F5F7FB] hover:text-[#123F83]"
+                  className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-royal-50 hover:text-royal-7"
                 >
                   {item.label}
                 </Link>
@@ -203,7 +203,7 @@ export default function Navbar() {
           <div className="mt-6 space-y-3">
             <Link
               href="/signin"
-              className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-[#F5F7FB] hover:text-[#123F83]"
+              className="block rounded-xl px-4 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-royal-50 hover:text-royal-700"
             >
               <div className="flex items-center justify-between">
                 <span>Account / Sign in</span>

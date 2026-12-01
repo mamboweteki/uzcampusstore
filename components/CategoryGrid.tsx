@@ -74,7 +74,7 @@ const CATEGORIES: CategoryItem[] = PRODUCT_CATEGORIES.map((cat) => ({
 
 export default function CategoryGrid() {
   return (
-    <section id="categories" className="bg-[#F5F7FB] py-16 sm:py-20 border-b border-slate-200">
+    <section id="categories" className="bg-royal-50 py-16 sm:py-20 border-b border-royal-100">
       <div className="container-width">
         <div className="mx-auto max-w-2xl text-center mb-16 sm:mb-20">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-royal-600">
@@ -101,7 +101,7 @@ export default function CategoryGrid() {
 
 function CategoryCard({ category }: { category: CategoryItem }) {
   return (
-    <div className="group rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm transition-all duration-300 hover:border-royal-200 hover:shadow-lg hover:shadow-royal-600/10">
+    <div className="group rounded-2xl border border-royal-100 bg-white p-5 sm:p-6 shadow-sm transition-all duration-300 hover:border-royal-300 hover:shadow-lg hover:shadow-royal-600/20">
       <div className="grid grid-cols-2 gap-3">
         {category.subcategories.map((sub) => (
           <a
@@ -131,7 +131,7 @@ function CategoryCard({ category }: { category: CategoryItem }) {
         <div className="mt-3 flex items-center gap-2 text-sm">
           <a
             href="#featured"
-            className="font-semibold text-royal-600 hover:text-royal-700 transition-colors"
+            className="font-semibold text-royal-700 hover:text-royal-800 transition-colors"
           >
             View More
           </a>

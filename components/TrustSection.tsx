@@ -42,7 +42,7 @@ export default function TrustSection() {
         <div className="grid gap-12 sm:gap-16 lg:grid-cols-4 items-start">
           {BENEFITS.map((benefit) => (
             <div key={benefit.title} className="flex flex-col gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-royal-50 text-royal-600 shadow-sm">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-royal-100 text-royal-700 shadow-sm">
                 <benefit.icon className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="font-display text-lg font-bold text-navy-900">

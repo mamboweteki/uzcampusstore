@@ -17,9 +17,9 @@ const baseStyles =
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-[#123F83] text-white shadow-lg shadow-[#123F83]/30 hover:bg-[#0d2f63] hover:shadow-xl hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[#123F83]/30 active:scale-[0.98]",
+    "bg-royal-600 text-white shadow-lg shadow-royal-600/30 hover:bg-royal-700 hover:shadow-xl hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-royal-600/30 active:scale-[0.98]",
   secondary:
-    "bg-white text-[#123F83] border border-[#123F83] shadow-sm hover:bg-[#123F83]/5 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[#123F83]/10 active:scale-[0.98]",
+    "bg-white text-royal-700 border border-royal-300 shadow-sm hover:bg-royal-50 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-royal-200 active:scale-[0.98]",
   outline:
     "border border-slate-200 bg-white text-slate-700 shadow-sm hover:bg-slate-50 hover:border-slate-300 focus-visible:ring-2 focus-visible:ring-slate-200 active:scale-[0.98]",
   ghost:

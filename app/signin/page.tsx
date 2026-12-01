@@ -15,10 +15,10 @@ export default function SignInPage() {
   };
 
   return (
-    <main className="bg-[#F5F7FB] pt-28 pb-24 sm:pt-36 sm:pb-32">
+    <main className="bg-royal-50 pt-28 pb-24 sm:pt-36 sm:pb-32">
       <div className="container-width">
         <div className="mx-auto max-w-md">
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xl sm:p-10">
+          <div className="rounded-2xl border border-royal-100 bg-white p-6 shadow-xl sm:p-10">
             <div className="mx-auto max-w-md text-center">
               <h1 className="font-display text-3xl font-bold tracking-tight text-navy-900">
                 Welcome back
@@ -60,7 +60,7 @@ export default function SignInPage() {
 
             <p className="mt-6 text-center text-sm text-slate-600">
               New to {MARKETPLACE_NAME}?{" "}
-              <Link href="/" className="font-bold text-[#123F83] hover:underline">
+              <Link href="/" className="font-bold text-royal-700 hover:underline">
                 Create an account
               </Link>
             </p>

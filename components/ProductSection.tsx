@@ -28,14 +28,14 @@ function ProductCard({ product }: { product: ProductCardProps }) {
           priority={product.id === DEMO_PRODUCTS[0].id}
         />
         {product.badge ? (
-          <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-[#B12704] px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-white shadow-sm">
+          <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-white shadow-sm">
             {product.badge}
           </span>
         ) : null}
         <button
           type="button"
           onClick={handleWishlist}
-          className="absolute top-3 right-3 z-20 h-9 w-9 rounded-full bg-white/90 backdrop-blur flex items-center justify-center text-slate-600 shadow-sm transition-all hover:bg-white hover:text-[#123F83]"
+          className="absolute top-3 right-3 z-20 h-9 w-9 rounded-full bg-white/90 backdrop-blur flex items-center justify-center text-slate-600 shadow-sm transition-all hover:bg-white hover:text-royal-700"
           aria-pressed={isWishlisted}
           aria-label={isWishlisted ? "Remove from wishlist" : "Add to wishlist"}
         >
@@ -63,7 +63,7 @@ function ProductCard({ product }: { product: ProductCardProps }) {
         </div>
 
         <div className="mt-2 flex items-baseline gap-1">
-          <span className="font-display text-xl font-extrabold text-[#B12704]">
+          <span className="font-display text-xl font-extrabold text-red-600">
             ${product.price.toFixed(2)}
           </span>
         </div>
@@ -86,7 +86,7 @@ function ProductCard({ product }: { product: ProductCardProps }) {
             className={`flex-1 items-center justify-center rounded-full py-2 text-xs font-bold transition-all duration-300 active:scale-[0.95] ${
               added
                 ? "bg-emerald-500 text-white shadow-lg shadow-emerald-500/30"
-                : "bg-[#FFA41C] text-white shadow-lg shadow-[#FFA41C]/30 hover:bg-[#fa8f0e] hover:shadow-xl"
+                : "bg-amber-500 text-white shadow-lg shadow-amber-500/40 hover:bg-amber-600 hover:shadow-xl"
             }`}
           >
             {added ? (
@@ -101,7 +101,7 @@ function ProductCard({ product }: { product: ProductCardProps }) {
           </button>
           <button
             type="button"
-            className="h-9 w-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-600 transition-all hover:bg-[#F5F7FB] hover:text-[#123F83] hover:border-royal-500"
+            className="h-9 w-9 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-600 transition-all hover:bg-royal-50 hover:text-royal-700 hover:border-royal-500"
             aria-label="View product"
           >
             <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />

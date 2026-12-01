@@ -69,7 +69,7 @@ const PROMO_CARDS: PromoCard[] = [
 
 export default function PromoCarousel() {
   return (
-    <section id="promo-carousel" className="bg-white py-16 sm:py-20 border-b border-slate-200">
+    <section id="promo-carousel" className="bg-royal-50 py-16 sm:py-20 border-b border-royal-100">
       <div className="container-width">
         <div className="flex items-center justify-between gap-4 mb-12 sm:mb-16">
           <div>
@@ -91,7 +91,7 @@ export default function PromoCarousel() {
               <a
                 key={card.id}
                 href={card.href}
-                className="flex-shrink-0 w-[340px] sm:w-[380px] md:w-[420px] lg:w-[480px] rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm transition-all duration-300 group hover:border-royal-200 hover:shadow-xl hover:shadow-royal-600/10"
+                className="flex-shrink-0 w-[340px] sm:w-[380px] md:w-[420px] lg:w-[480px] rounded-2xl border border-royal-100 bg-gradient-to-br from-royal-50 via-white to-sun-50 overflow-hidden shadow-sm transition-all duration-300 group hover:border-royal-300 hover:shadow-xl hover:shadow-royal-600/20"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
@@ -103,8 +103,8 @@ export default function PromoCarousel() {
                     priority={card.id === PROMO_CARDS[0].id}
                   />
                   {card.badge ? (
-                    <span className="absolute left-4 top-4 inline-flex items-center gap-1 rounded-full bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-[#B12704] shadow-sm">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#B12704]" />
+                    <span className="absolute left-4 top-4 inline-flex items-center gap-1 rounded-full bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-royal-700 shadow-sm">
+                      <span className="h-1.5 w-1.5 rounded-full bg-royal-600" />
                       {card.badge}
                     </span>
                   ) : null}
@@ -118,7 +118,7 @@ export default function PromoCarousel() {
                     {card.subtitle}
                   </p>
                   <div className="mt-5 flex items-center gap-2">
-                    <span className="inline-flex items-center gap-1 rounded-full bg-royal-50 px-3 py-1.5 text-[11px] font-bold uppercase tracking-wide text-royal-700">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-royal-600 px-3 py-1.5 text-[11px] font-bold uppercase tracking-wide text-white shadow-md">
                       <span className="h-1.5 w-1.5 rounded-full bg-royal-600" />
                       {card.cta}
                     </span>

@@ -128,7 +128,7 @@ function AmazonStyleCard({ listing }: { listing: ListingItem }) {
       </div>
 
       <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-        <span className="font-display text-2xl font-extrabold text-[#123F83]">
+        <span className="font-display text-2xl font-extrabold text-royal-700">
           {price > 0 ? `$${price.toFixed(2)}` : "Free"}
         </span>
         <span className="text-xs font-semibold text-slate-500">{categoryMeta?.name ?? categoryName}</span>
@@ -169,7 +169,7 @@ function AlibabaStyleCard({ listing }: { listing: ListingItem }) {
         </div>
 
         <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-          <span className="font-display text-2xl font-extrabold text-[#123F83]">
+          <span className="font-display text-2xl font-extrabold text-royal-700">
             {price > 0 ? `$${price.toFixed(2)}` : "Free"}
           </span>
           <span className="rounded-full bg-royal-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-royal-700">
